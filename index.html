@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CV en ligne de Pavlo Veretilnyi, Développeur Web & Web Mobile Junior (HTML5, CSS3, JavaScript, PHP, React, Node.js)."
+    />
+    <title>Pavlo Veretilnyi — Développeur Web &amp; Web Mobile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <section
+        class="container header-inner"
+        aria-label="Barre de navigation principale"
+      >
+        <span class="brand-logo">PV</span>
+
+        <!-- Navigation Desktop (>= 1024px) -->
+        <nav class="nav-desktop" aria-label="Menu principal">
+          <ul class="nav-list">
+            <li><a href="#accueil" class="nav-link">Accueil</a></li>
+            <li><a href="#competences" class="nav-link">Compétences</a></li>
+            <li><a href="#experiences" class="nav-link">Expériences</a></li>
+            <li><a href="#projets" class="nav-link">Projets</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a
+          href="mailto:pavloveretilnyi@gmail.com"
+          class="btn btn-accent header-cta"
+          >Contactez-moi</a
+        >
+
+        <!-- Menu Mobile & Tablette sans JavaScript (< 1024px) -->
+        <details class="mobile-menu">
+          <summary
+            class="burger-btn"
+            aria-label="Ouvrir ou fermer le menu de navigation"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </summary>
+          <nav class="nav-mobile" aria-label="Menu mobile">
+            <ul class="nav-mobile-list">
+              <li><a href="#accueil" class="nav-mobile-link">Accueil</a></li>
+              <li>
+                <a href="#competences" class="nav-mobile-link">Compétences</a>
+              </li>
+              <li>
+                <a href="#experiences" class="nav-mobile-link">Expériences</a>
+              </li>
+              <li><a href="#projets" class="nav-mobile-link">Projets</a></li>
+              <li><a href="#contact" class="nav-mobile-link">Contact</a></li>
+            </ul>
+          </nav>
+        </details>
+      </section>
+    </header>
+
+    <main id="main-content">
+      <!-- SECTION 1 : HERO / PRÉSENTATION -->
+      <aside id="accueil" class="hero-section">
+        <article class="container hero-grid">
+          <figure class="hero-avatar">
+            <img
+              src="assets/images/avatar.svg"
+              alt="Illustration d'un portrait utilisé comme avatar de Pavlo Veretilnyi"
+            />
+          </figure>
+
+          <header class="hero-content">
+            <h1 class="hero-title" headingoffset="0">Pavlo Veretilnyi</h1>
+            <p class="hero-subtitle">Développeur Web &amp; Web Mobile</p>
+            <p class="hero-description">
+              En reconversion vers le développement web, je conçois des
+              applications et des interfaces accessibles, responsives et faciles
+              à utiliser. Je m'appuie sur mon expérience d'ingénieur et sur ma
+              formation en développement web.
+            </p>
+            <nav class="hero-actions" aria-label="Actions principales">
+              <a href="mailto:pavloveretilnyi@gmail.com" class="btn btn-primary"
+                >Contactez-moi</a
+              >
+              <a href="#projets" class="btn btn-outline">Voir mes projets</a>
+            </nav>
+          </header>
+        </article>
+      </aside>
+
+      <!-- SECTION 2 : COMPÉTENCES -->
+      <aside id="competences" class="section-block">
+        <article class="container">
+          <header class="section-header">
+            <h2 class="section-title">Compétences</h2>
+          </header>
+          <ul
+            class="skills-list"
+            aria-label="Liste des compétences techniques et transversales"
+          >
+            <li class="skill-badge badge-blue">React</li>
+            <li class="skill-badge badge-blue">Node.js</li>
+            <li class="skill-badge badge-blue">CSS3</li>
+            <li class="skill-badge badge-blue">HTML5</li>
+            <li class="skill-badge badge-blue">JavaScript</li>
+            <li class="skill-badge badge-teal">PHP / Symfony</li>
+            <li class="skill-badge badge-teal">MySQL</li>
+            <li class="skill-badge badge-teal">Git &amp; GitHub</li>
+            <li class="skill-badge badge-teal">Figma</li>
+            <li class="skill-badge badge-slate">Responsive Design</li>
+            <li class="skill-badge badge-slate">Accessibilité WCAG</li>
+            <li class="skill-badge badge-slate">Méthode Agile</li>
+          </ul>
+        </article>
+      </aside>
+
+      <!-- SECTION 3 : EXPÉRIENCES -->
+      <aside id="experiences" class="section-block section-bordered">
+        <article class="container">
+          <header class="section-header">
+            <h2 class="section-title">Expériences</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <p class="timeline-date">
+                <time datetime="2026">2026</time> – Présent
+              </p>
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="timeline-content">
+                <h3 class="timeline-role">
+                  Stagiaire Développeur Web Full-Stack — Agence Web Loire
+                </h3>
+                <p class="timeline-text">
+                  Conception et intégration d'interfaces responsives en HTML5,
+                  CSS3 et JavaScript. Participation au développement d'API REST
+                  avec Node.js et optimisation de l'accessibilité numérique.
+                </p>
+              </article>
+            </li>
+
+            <li class="timeline-item">
+              <p class="timeline-date">
+                <time datetime="2024">2024</time> –
+                <time datetime="2026">2026</time>
+              </p>
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="timeline-content">
+                <h3 class="timeline-role">
+                  Intégrateur Web Junior — Studio Digital Centre
+                </h3>
+                <p class="timeline-text">
+                  Traduction de maquettes Figma en pages web statiques conformes
+                  aux standards W3C. Maintenance évolutive de sites vitrines et
+                  amélioration des performances front-end.
+                </p>
+              </article>
+            </li>
+
+            <li class="timeline-item">
+              <p class="timeline-date">
+                <time datetime="2022">2022</time> –
+                <time datetime="2024">2024</time>
+              </p>
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="timeline-content">
+                <h3 class="timeline-role">
+                  Assistant Support Numérique — Association TechPourTous
+                </h3>
+                <p class="timeline-text">
+                  Accompagnement des utilisateurs sur les outils web, rédaction
+                  de documentation technique et animation d'ateliers
+                  d'initiation au développement web.
+                </p>
+              </article>
+            </li>
+          </ol>
+        </article>
+      </aside>
+
+      <!-- SECTION 4 : PROJETS -->
+      <aside id="projets" class="section-block section-bordered">
+        <aside class="container">
+          <header class="section-header">
+            <h2 class="section-title">Projets</h2>
+          </header>
+
+          <aside class="projects-grid" aria-label="Galerie de réalisations">
+            <!-- Projet 01 -->
+            <aside class="project-card">
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-giftlink.svg"
+                  alt="Aperçu illustré d'une interface de recherche et de sélection de cadeaux"
+                />
+                <figcaption class="visually-hidden">
+                  Maquette fonctionnelle de l'application GiftLink
+                </figcaption>
+              </figure>
+
+              <section class="project-body">
+                <h3 class="project-title">GiftLink — Application web</h3>
+                <ul class="project-tags" aria-label="Technologies utilisées">
+                  <li class="tag-pill badge-blue">React</li>
+                  <li class="tag-pill badge-teal">Node.js</li>
+                  <li class="tag-pill badge-slate">MongoDB</li>
+                </ul>
+                <p class="project-excerpt">
+                  Application de recherche et de partage d'idées cadeaux avec
+                  authentification utilisateur.
+                </p>
+                <a
+                  href="https://github.com/PavloVeretilnyi/fullstack-capstone-project"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Voir le code de GiftLink sur GitHub"
+                >
+                  Voir le projet →
+                </a>
+              </section>
+            </aside>
+
+            <!-- Projet 02 -->
+            <aside class="project-card">
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-webzine.svg"
+                  alt="Aperçu illustré d'un site éditorial de type webzine"
+                />
+                <figcaption class="visually-hidden">
+                  Intégration d'une interface éditoriale avec une mise en page
+                  responsive
+                </figcaption>
+              </figure>
+
+              <section class="project-body">
+                <h3 class="project-title">Webzine — Site éditorial</h3>
+                <ul class="project-tags" aria-label="Technologies utilisées">
+                  <li class="tag-pill badge-blue">HTML5</li>
+                  <li class="tag-pill badge-teal">CSS3</li>
+                  <li class="tag-pill badge-slate">Responsive</li>
+                </ul>
+                <p class="project-excerpt">
+                  Outil collaboratif de suivi de projets agiles avec gestion des
+                  priorités, filtres dynamiques et authentification sécurisée.
+                </p>
+                <a
+                  href="https://github.com/pablonuevo/webzine"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Voir le code de Webzine sur GitHub"
+                >
+                  Voir le projet →
+                </a>
+              </section>
+            </aside>
+
+            <!-- Projet 03 -->
+            <aside class="project-card">
+              <figure class="project-media">
+                <img
+                  src="assets/images/project-plants.svg"
+                  alt="Aperçu illustré d'une boutique de plantes avec des cartes produits"
+                />
+                <figcaption class="visually-hidden">
+                  Interface de boutique avec affichage des produits et gestion
+                  du panier avec Redux
+                </figcaption>
+              </figure>
+
+              <section class="project-body">
+                <h3 class="project-title">Panier de plantes — React</h3>
+                <ul class="project-tags" aria-label="Technologies utilisées">
+                  <li class="tag-pill badge-blue">React</li>
+                  <li class="tag-pill badge-teal">Redux</li>
+                  <li class="tag-pill badge-slate">Figma</li>
+                </ul>
+                <p class="project-excerpt">
+                  Interface de boutique en ligne dédiée à la vente de plantes
+                  avec affichage clair des fiches produits.
+                </p>
+                <a
+                  href="https://github.com/PavloVeretilnyi/e-plantShopping"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Voir le code de Panier de plantes sur GitHub"
+                >
+                  Voir le projet →
+                </a>
+              </section>
+            </aside>
+          </aside>
+        </aside>
+      </aside>
+
+      <!-- SECTION 5 : CONTACT -->
+      <aside id="contact" class="contact-section">
+        <aside class="container contact-grid">
+          <section class="contact-info" aria-labelledby="contact-heading">
+            <header class="section-header">
+              <h2 id="contact-heading" class="section-title">Contact</h2>
+            </header>
+            <p class="contact-intro">
+              Disponible pour un stage ou une opportunité en développement web.
+              N'hésitez pas à me contacter via mes coordonnées ou le formulaire
+              ci-contre.
+            </p>
+
+            <address class="contact-details">
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                  </span>
+                  <a href="tel:+33612345678">07 44 73 82 18</a>
+                </li>
+
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </span>
+                  <a href="mailto:pavloveretilnyi@gmail.com"
+                    >pavloveretilnyi@gmail.com</a
+                  >
+                </li>
+
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <span>Orléans (45000), France</span>
+                </li>
+
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="2" y1="12" x2="22" y2="12" />
+                      <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                      />
+                    </svg>
+                  </span>
+                  <a
+                    href="https://github.com/PavloVeretilnyi"
+                    target="_blank"
+                    rel="https://github.com/PavloVeretilnyi"
+                    >github.com/PavloVeretilnyi</a
+                  >
+                </li>
+              </ul>
+            </address>
+          </section>
+
+          <form class="contact-form" action="#contact" method="post">
+            <fieldset class="form-fieldset">
+              <legend class="visually-hidden">
+                Envoyer un message à Pavlo
+              </legend>
+
+              <p class="form-row-split">
+                <span class="form-group">
+                  <label for="nom" class="form-label"
+                    >Nom <abbr title="obligatoire">*</abbr></label
+                  >
+                  <input
+                    type="text"
+                    id="nom"
+                    name="nom"
+                    class="form-control"
+                    placeholder="Nom"
+                    autocomplete="family-name"
+                    required
+                  />
+                </span>
+
+                <span class="form-group">
+                  <label for="prenom" class="form-label"
+                    >Prénom <abbr title="obligatoire">*</abbr></label
+                  >
+                  <input
+                    type="text"
+                    id="prenom"
+                    name="prenom"
+                    class="form-control"
+                    placeholder="Prénom"
+                    autocomplete="given-name"
+                    required
+                  />
+                </span>
+              </p>
+
+              <p class="form-row-split">
+                <span class="form-group">
+                  <label for="email" class="form-label"
+                    >Email <abbr title="obligatoire">*</abbr></label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="Email"
+                    autocomplete="email"
+                    required
+                  />
+                </span>
+
+                <span class="form-group">
+                  <label for="telephone" class="form-label"
+                    >Téléphone <abbr title="obligatoire">*</abbr></label
+                  >
+                  <input
+                    type="tel"
+                    id="telephone"
+                    name="telephone"
+                    class="form-control"
+                    placeholder="Téléphone"
+                    autocomplete="tel"
+                    required
+                  />
+                </span>
+              </p>
+
+              <p class="form-group">
+                <label for="sujet" class="form-label"
+                  >Sujet <abbr title="obligatoire">*</abbr></label
+                >
+                <input
+                  type="text"
+                  id="sujet"
+                  name="sujet"
+                  class="form-control"
+                  placeholder="Sujet de votre message"
+                  required
+                />
+              </p>
+
+              <p class="form-group">
+                <label for="message" class="form-label"
+                  >Message <abbr title="obligatoire">*</abbr></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control form-textarea"
+                  rows="4"
+                  placeholder="Votre message..."
+                  required
+                ></textarea>
+              </p>
+
+              <button type="submit" class="btn btn-accent btn-submit">
+                Envoyer le message
+              </button>
+            </fieldset>
+          </form>
+        </aside>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <section class="container footer-grid" aria-label="Pied de page">
+        <span class="footer-logo">PV</span>
+
+        <p class="footer-copy">
+          © Copyright Pavlo Veretilnyi 2026 — Tous droits réservés
+        </p>
+
+        <ul class="social-list" aria-label="Réseaux sociaux">
+          <li>
+            <a
+              href="https://github.com/PavloVeretilnyi/"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Profil GitHub de Pavlo Veretilnyi"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.43 9.63 8.2 11.19.6.11.82-.26.82-.57v-2.02c-3.34.72-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.72-1.33-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.22 1.84 1.22 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.66-.3-5.47-1.31-5.47-5.84 0-1.29.47-2.35 1.24-3.17-.12-.3-.54-1.51.12-3.14 0 0 1.01-.32 3.3 1.21a11.6 11.6 0 0 1 6 0c2.29-1.53 3.3-1.21 3.3-1.21.66 1.63.24 2.84.12 3.14.77.82 1.24 1.88 1.24 3.17 0 4.54-2.81 5.54-5.49 5.83.43.37.82 1.09.82 2.2v3.26c0 .31.22.69.83.57 4.76-1.56 8.19-5.98 8.19-11.19C24 5.78 18.63.5 12 .5z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/pavlo-veretilnyi/"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Profil LinkedIn de Pavlo Veretilnyi"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="mailto:pavloveretilnyi@gmail.com"
+              class="social-link"
+              aria-label="Envoyer un e-mail"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </footer>
+  </body>
+</html>
